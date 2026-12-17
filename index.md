@@ -1,5 +1,5 @@
 ---
 layout: default
 title: Home
-description: DevOps Engineer & Creative Technologist - Adrian Berger
+description: Platform Engineer & Creative Technologist - Adrian Berger
 ---

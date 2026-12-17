@@ -9,10 +9,10 @@ version: 2
 
 # Personal info
 name: Adrian Berger
-title: DevOps Engineer
+title: Platform Engineer & Architect
 email: adrian@natron.io
 description: >-
-  DevOps Engineer with expertise in cloud-native technologies,based in Switzerland.
+  Platform Engineer & Architect with expertise in cloud-native technologies, based in Switzerland.
 
 # Dark Mode (true/false/never)
 darkmode: true
@@ -30,49 +30,37 @@ about_content: |
   I'm living in Switzerland and currently working for Natron Tech AG.
 
 content:
-  - title: Skills
-    layout: list
-    content:
-      - title: Cloud Native
-        layout: left
-        description: |
-          * Kubernetes
-          * Helm
-          * GitLab CI
-          * GitOps (Flux)
-          * Docker
-      - title: Technologies
-        layout: left
-        description: |
-          * Windows Server
-          * Internet Information Services (IIS)
-          * Apache HTTP server
-          * Apache Tomcat
-      - title: Programming (beginner)
-        layout: left
-        description: |
-          * Java (Spring)
-          * PHP (Laravel)
-          * JavaScript (Vue.js)
-      - title: Scripting (advanced)
-        layout: left
-        description: |
-          * PowerShell
-      - title: Scripting (beginner)
-        layout: left
-        description: |
-          * Bash
-          * Ruby
-          * Python
-
   - title: Projects
     layout: list
     content:
+      - title: Alvyo
+        sub_title: Wander-App für die Schweiz
+        caption: author
+        link: https://alvyo.tellbow.ch/
+        link_text: Website
+        additional_links:
+          - title: Play Store
+            icon: fab fa-google-play
+            url: https://play.google.com/store/apps/details?id=ch.tellbow.alvyo
+          - title: App Store
+            icon: fab fa-app-store-ios
+            url: https://apps.apple.com/ch/app/alvyo/id6821958697
+        layout: left
+        description: |
+          Touren planen, Wanderungen aufzeichnen und teilen
+          * Routen auf der Landeskarte von swisstopo
+          * Offline-Karten und Navigation mit Sprachanweisungen
+          * Mehrtägige Etappentouren mit Hütten und öffentlichem Verkehr
+          * Kostenlos und quelloffen
       - title: Tellbow
         sub_title: Schwingen
         caption: author
         link: https://schwingen.tellbow.ch/
         link_text: Website
+        additional_links:
+          - title: App Store
+            icon: fab fa-app-store-ios
+            url: https://apps.apple.com/ch/app/schwingen/id6833857125
         layout: left
         description: |
           Alles rund ums Schwingen
@@ -198,21 +186,6 @@ content:
         description: |
           * Plan and Administer SharePoint 2016 (203391 @ Digicomp)
           * Installing and Configuring Windows Server 2012 (70-410)
-
-  - title: Interests
-    layout: list
-    content:
-      - layout: left
-        title: Outdoor
-        description: |
-          * Travel
-          * Swimming
-          * Snowboarding
-      - layout: left
-        title: Indoor
-        description: |
-          * Gaming
-          * Movies/Series
 
   - title: Interactive Art
     layout: text
